@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #FFFFFF;
+  --fog: #F4F5F7;
+  --ink: #111827;
+  --slate: #4B5563;
+  --cobalt: #1D4ED8;
+  --hairline: #DCE1EA;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-manrope), "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-arch {
+  font-family: var(--font-space), "Space Grotesk", sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
